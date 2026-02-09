@@ -57,5 +57,12 @@ public class StreamAPIUseCases {
                 boolean allEven = numbers.stream().allMatch(n -> n % 2 == 0);
                 boolean anyEven = numbers.stream().anyMatch(n -> n % 2 == 0);
                 System.out.println("All Even: " + allEven + ", Any Even: " + anyEven);
+
+                // UC2.9: Sort Stream
+                System.out.println("\n--- UC2.9: Sort Stream ---");
+                List<Integer> sortedNumbers = numbers.stream()
+                                .sorted()
+                                .collect(Collectors.toList());
+                System.out.println("Sorted: " + sortedNumbers);
         }
 }
