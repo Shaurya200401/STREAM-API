@@ -17,5 +17,12 @@ public class StreamAPIUseCases {
                 .map(n -> n * 2)
                 .forEach(n -> System.out.print(n + " "));
         System.out.println();
+
+        // UC2.3: Collect Results
+        System.out.println("\n--- UC2.3: Collect Results ---");
+        List<Integer> doubledNumbers = numbers.stream()
+                .map(n -> n * 2)
+                .collect(Collectors.toList());
+        System.out.println("Collected: " + doubledNumbers);
     }
 }
