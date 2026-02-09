@@ -10,5 +10,12 @@ public class StreamAPIUseCases {
         System.out.println("--- UC2.1: Iterate ---");
         numbers.stream().forEach(n -> System.out.print(n + " "));
         System.out.println();
+
+        // UC2.2: Transform
+        System.out.println("\n--- UC2.2: Transform ---");
+        numbers.stream()
+                .map(n -> n * 2)
+                .forEach(n -> System.out.print(n + " "));
+        System.out.println();
     }
 }
