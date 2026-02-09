@@ -24,5 +24,12 @@ public class StreamAPIUseCases {
                 .map(n -> n * 2)
                 .collect(Collectors.toList());
         System.out.println("Collected: " + doubledNumbers);
+
+        // UC2.4: Filter Even Numbers
+        System.out.println("\n--- UC2.4: Filter Even Numbers ---");
+        numbers.stream()
+                .filter(n -> n % 2 == 0)
+                .forEach(n -> System.out.print(n + " "));
+        System.out.println();
     }
 }
