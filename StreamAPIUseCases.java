@@ -51,5 +51,11 @@ public class StreamAPIUseCases {
                 int sum = numbers.stream().mapToInt(Integer::intValue).sum();
                 double average = numbers.stream().mapToInt(Integer::intValue).average().orElse(0.0);
                 System.out.println("Sum: " + sum + ", Average: " + average);
+
+                // UC2.8: Match
+                System.out.println("\n--- UC2.8: Match ---");
+                boolean allEven = numbers.stream().allMatch(n -> n % 2 == 0);
+                boolean anyEven = numbers.stream().anyMatch(n -> n % 2 == 0);
+                System.out.println("All Even: " + allEven + ", Any Even: " + anyEven);
         }
 }
