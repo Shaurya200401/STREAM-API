@@ -45,5 +45,11 @@ public class StreamAPIUseCases {
                 Integer min = numbers.stream().min(Integer::compareTo).orElse(null);
                 Integer max = numbers.stream().max(Integer::compareTo).orElse(null);
                 System.out.println("Min: " + min + ", Max: " + max);
+
+                // UC2.7: Sum and Average
+                System.out.println("\n--- UC2.7: Sum and Average ---");
+                int sum = numbers.stream().mapToInt(Integer::intValue).sum();
+                double average = numbers.stream().mapToInt(Integer::intValue).average().orElse(0.0);
+                System.out.println("Sum: " + sum + ", Average: " + average);
         }
 }
