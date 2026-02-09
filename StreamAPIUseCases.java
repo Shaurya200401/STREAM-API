@@ -39,5 +39,11 @@ public class StreamAPIUseCases {
                                 .findFirst()
                                 .orElse(null);
                 System.out.println("First Even: " + firstEven);
+
+                // UC2.6: Find Min and Max
+                System.out.println("\n--- UC2.6: Find Min and Max ---");
+                Integer min = numbers.stream().min(Integer::compareTo).orElse(null);
+                Integer max = numbers.stream().max(Integer::compareTo).orElse(null);
+                System.out.println("Min: " + min + ", Max: " + max);
         }
 }
