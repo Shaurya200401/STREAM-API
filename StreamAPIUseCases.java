@@ -2,34 +2,42 @@ import java.util.*;
 import java.util.stream.*;
 
 public class StreamAPIUseCases {
-    public static void main(String[] args) {
-        // Shared data
-        List<Integer> numbers = Arrays.asList(1, 2, 3, 4, 10, 5, 2, 8, 9, 6);
+        public static void main(String[] args) {
+                // Shared data
+                List<Integer> numbers = Arrays.asList(1, 2, 3, 4, 10, 5, 2, 8, 9, 6);
 
-        // UC2.1: Iterate
-        System.out.println("--- UC2.1: Iterate ---");
-        numbers.stream().forEach(n -> System.out.print(n + " "));
-        System.out.println();
+                // UC2.1: Iterate
+                System.out.println("--- UC2.1: Iterate ---");
+                numbers.stream().forEach(n -> System.out.print(n + " "));
+                System.out.println();
 
-        // UC2.2: Transform
-        System.out.println("\n--- UC2.2: Transform ---");
-        numbers.stream()
-                .map(n -> n * 2)
-                .forEach(n -> System.out.print(n + " "));
-        System.out.println();
+                // UC2.2: Transform
+                System.out.println("\n--- UC2.2: Transform ---");
+                numbers.stream()
+                                .map(n -> n * 2)
+                                .forEach(n -> System.out.print(n + " "));
+                System.out.println();
 
-        // UC2.3: Collect Results
-        System.out.println("\n--- UC2.3: Collect Results ---");
-        List<Integer> doubledNumbers = numbers.stream()
-                .map(n -> n * 2)
-                .collect(Collectors.toList());
-        System.out.println("Collected: " + doubledNumbers);
+                // UC2.3: Collect Results
+                System.out.println("\n--- UC2.3: Collect Results ---");
+                List<Integer> doubledNumbers = numbers.stream()
+                                .map(n -> n * 2)
+                                .collect(Collectors.toList());
+                System.out.println("Collected: " + doubledNumbers);
 
-        // UC2.4: Filter Even Numbers
-        System.out.println("\n--- UC2.4: Filter Even Numbers ---");
-        numbers.stream()
-                .filter(n -> n % 2 == 0)
-                .forEach(n -> System.out.print(n + " "));
-        System.out.println();
-    }
+                // UC2.4: Filter Even Numbers
+                System.out.println("\n--- UC2.4: Filter Even Numbers ---");
+                numbers.stream()
+                                .filter(n -> n % 2 == 0)
+                                .forEach(n -> System.out.print(n + " "));
+                System.out.println();
+
+                // UC2.5: Find First Even Number
+                System.out.println("\n--- UC2.5: Find First Even Number ---");
+                Integer firstEven = numbers.stream()
+                                .filter(n -> n % 2 == 0)
+                                .findFirst()
+                                .orElse(null);
+                System.out.println("First Even: " + firstEven);
+        }
 }
