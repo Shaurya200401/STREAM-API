@@ -1,20 +1,34 @@
 # Java Stream API Use Cases
 
 ## Project Overview
-This project implements Java Stream API Use Cases (UC2.1 - UC2.9) to demonstrate functional programming concepts in Java.
+This project implements Java Stream API Use Cases to demonstrate functional programming concepts in Java.
 
-## Use Cases
-*   **UC2.1**: Create Stream & Iterate
-*   **UC2.2**: Transform Elements
-*   **UC2.3**: Collect Results
-*   **UC2.4**: Filter Even Numbers
-*   **UC2.5**: Find First Even Number
-*   **UC2.6**: Find Min and Max
-*   **UC2.7**: Sum and Average
-*   **UC2.8**: All Match / Any Match
-*   **UC2.9**: Sort Stream
+## UC1: Create Stream and iterate elements
+Ability to Create a Stream and Iterate to show each element of the stream.
 
-## Git Branching Strategy
-*   **main**: Contains only this README.
-*   **dev**: Contains the final Java implementation.
-*   **feature/UC2.x**: Cumulative implementation branches.
+## UC2: Transform Elements using map
+Ability to Transform each element to double and store the result.
+
+## UC3: Collect results after map
+Ability to store the transformed double value into a new List.
+
+## UC4: Filter even numbers using filter
+Ability to filter the even numbers from the number Stream and store the result.
+
+## UC5: Find first even number using findfirst
+Ability to peak and show the first even number in the number stream.
+
+## UC6: Find Min and Max using min and max
+Ability to find min and max even number in the number stream.
+
+## UC7: Sum and average of elements
+Ability to find the sum and the average in the number stream.
+
+## UC8: Match all or even numbers
+Ability to find if all the number or atleast one number is even in the number stream.
+
+## UC9: Sort ascending using sorted
+Ability to sort the number stream in Ascending Order.
+
+## How to Run
+Compile using javac StreamAPIUseCases.java and run using java StreamAPIUseCases.
